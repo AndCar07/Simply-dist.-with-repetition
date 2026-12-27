@@ -11,7 +11,7 @@ void centro(int array[], int somme[], int n);
 
 int main(){
     int n;
-    cout<<"quanti valori vuoi combinare?: ";
+    cout<<"quanti valori vuoi disporre?: ";
     cin>>n;
     
     int array[n];
